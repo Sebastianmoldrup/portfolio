@@ -35,10 +35,12 @@ const HeroSection = () => {
           </div>
 
           <div className="flex gap-4">
-            <Button>
-              Se prosjekter
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Button>
+            <Link href="#projects">
+              <Button>
+                Se prosjekter
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Button>
+            </Link>
             <a href="/cv-sebastian-møldrup.pdf" download>
               <Button variant="outline">Last ned CV</Button>
             </a>
